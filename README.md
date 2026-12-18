@@ -1,54 +1,49 @@
-# Hi, I'm Youhana Sheriff 👋
+# Hi, I'm Youhana Sheriff
 
-### Senior Software Engineer — Edge-AI & LLM Systems
+### Systems & AI Engineer
 
-I build AI that runs in the real world: **on-device & edge inference on constrained
-hardware**, **LLM/agent/RAG systems**, and the full-stack apps that ship them to users.
-Electronics & Communication Engineer (B.E.), 5+ years and 20+ projects across mobile,
-web, and cloud.
-
-🔭 edge/on-device AI · 🤖 LLM agents & RAG · 🎙️ real-time voice & vision · 📱 full-stack delivery
+I build low-level engines, GPU compute ports, on-device AI pipelines, and full-stack products. Electronics & Communication Engineer (B.E.) with 5+ years and 20+ shipped projects across systems, mobile, web, and cloud.
 
 ---
 
-### 🧠 AI engineering & open source
+### Featured Projects
 
-**Edge & on-device AI**
 | Project | What it is |
 |---|---|
-| **[models-edge-devices](https://github.com/youhanasheriff/models-edge-devices)** | Split-architecture edge AI: YOLO → LoRA-tuned TinyLlama on NPU/BPU; INT8/GGUF quantization, llama.cpp, MLX |
-| **[pocket_ai](https://github.com/youhanasheriff/pocket_ai)** | Real-time YOLO11 obstacle detection for edge devices — depth estimation, spatial reasoning, spoken guidance (<30ms) |
+| **[Kardyn](https://github.com/youhanasheriff/kardyn)** ([Live Demos](https://youhanasheriff.github.io/kardyn/)) | Lightweight, headless-first 2D and 3D game engine with a Rust core (Box2D v3, Jolt Physics, wgpu PBR) and TypeScript scripting on QuickJS-ng |
+| **[PhysX-HIP](https://github.com/youhanasheriff/physx-hip)** | Porting NVIDIA PhysX GPU physics simulation from CUDA to AMD HIP (ROCm) for Radeon hardware |
+| **[PocketGround](https://github.com/youhanasheriff/pocketground)** ([Interactive Report](https://youhanasheriff.github.io/pocketground/)) | Small-model local RAG benchmark comparing answer quality, parameter count, quantization, and speed with full response review |
+| **[BitChat Desktop](https://github.com/youhanasheriff/bitchat-desktop)** ([Website](https://youhanasheriff.github.io/bitchat-desktop-site/)) | Independent native desktop client compatible with the Bitchat protocol across macOS, Windows, and Linux |
 
-**LLM systems, agents & RAG**
+### Edge & On-Device AI
+
 | Project | What it is |
 |---|---|
-| **[SimpleMem](https://github.com/youhanasheriff/SimpleMemJs)** · `@sheriax/simplemem` | Lifelong memory for LLM agents — semantic compression + vector search, ~30× fewer tokens than full-context |
-| **[llm-rag](https://github.com/youhanasheriff/llm-rag)** | RAG over your PDFs: embeddings + vector search + LLM Q&A |
+| **[pocket_ai](https://github.com/youhanasheriff/pocket_ai)** | Offline real-time YOLO11 obstacle detection with depth estimation, spatial reasoning, and spoken navigation guidance (<30ms) |
+| **[models-edge-devices](https://github.com/youhanasheriff/models-edge-devices)** | Split-architecture edge AI pipeline pairing YOLO vision with a LoRA-tuned TinyLlama on NPU/BPU hardware (INT8/GGUF, llama.cpp, MLX) |
 
-**Real-time voice & media AI**
-| Project | What it is |
-|---|---|
-| **[video-composer](https://github.com/youhanasheriff/video-composer)** | AI short-form video pipeline: TTS + Whisper + GPT-4 Vision → TikTok / Shorts / Reels |
-| **[audio-transcription](https://github.com/youhanasheriff/audio-transcription)** | Upload/record audio → AI transcription |
+### Published Packages & Developer Tools
 
-### 🚀 AI products shipped to users
-- **Kizu** — AI personal-finance app: ML Kit OCR receipt scanning + Claude for transaction extraction & insights (Flutter)
-- **Chatiko AI** — AI chatbot companion, live on Google Play
-- **Talky** — language-learning app with AI content moderation
+| Package / Repo | Ecosystem | What it is |
+|---|---|---|
+| **[`@sheriax/simplemem`](https://github.com/youhanasheriff/SimpleMemJs)** | npm | Lifelong memory for LLM agents with semantic compression and vector search (Bun, Node, Deno) |
+| **[`translations_code_gen`](https://github.com/youhanasheriff/translations_code_gen)** | pub.dev | Type-safe translation key and value code generator for Dart and Flutter |
+| **[`flutter_stripe_connect`](https://github.com/sheriax/flutter_stripe_connect)** | pub.dev | Flutter plugin for Stripe Connect embedded onboarding, payouts, and payments UI |
+| **[`aws-nuke-all`](https://github.com/youhanasheriff/aws-nuke-all)** | npm | CLI to scan and wipe all AWS resources across regions with explicit confirmation |
+| **[`skills`](https://github.com/youhanasheriff/skills)** | CLI | Reusable developer workflows including `product-docs-site` |
 
-### 📦 Published packages
-- **[`@sheriax/simplemem`](https://github.com/youhanasheriff/SimpleMemJs)** (npm) — LLM agent memory + vector search
-- **[`aws-nuke-all`](https://github.com/youhanasheriff/aws-nuke-all)** (npm) — delete all AWS resources across regions
-- **[`flutter_stripe_connect`](https://github.com/sheriax/flutter_stripe_connect)** (pub.dev) — Stripe Connect for Flutter
-- **[`translations_code_gen`](https://github.com/youhanasheriff/translations_code_gen)** (pub.dev) — type-safe translation codegen for Dart
+### Products Shipped
 
-### 🧩 Also build (full-stack & mobile)
-[Drawink](https://github.com/sheriax/drawink) (collaborative whiteboard) · Cubanin & Echify (social commerce) · RouteX (logistics, offline-first GPS) · Nidaa & TNTJ apps — cross-platform with Flutter, React Native (Expo), Next.js.
+- **Kizu**: Personal-finance app with ML Kit OCR receipt scanning and automated transaction extraction (Flutter)
+- **Chatiko AI**: Conversational mobile app published on Google Play
+- **Talky**: Language-learning app with automated content moderation
+- **[Drawink](https://github.com/sheriax/drawink)**: Collaborative virtual whiteboard for hand-drawn style diagrams
 
-### 🧰 Tech
-**AI/ML:** LLMs (Claude · Gemini · OpenAI · OpenRouter · local) · RAG · vector search · LoRA/MLX fine-tuning · llama.cpp · ONNX · YOLO · ML Kit
-**Languages:** TypeScript · Python · Dart · Rust · Kotlin
-**Frameworks:** Next.js · React · React Native (Expo) · Flutter · Node.js / NestJS / Fastify
-**Cloud/Infra:** AWS · GCP · Firebase · Docker · Kubernetes · Cloudflare · GitHub Actions
+### Tech Stack
 
-🌐 [youhanasheriff.com](https://youhanasheriff.com) · ✍️ [youhanasheriff.com/blog](https://youhanasheriff.com/blog) · 💼 [LinkedIn](https://linkedin.com/in/youhanasheriff)
+- **Systems & Graphics:** Rust, C++, wgpu, Box2D, Jolt Physics, AMD HIP / ROCm, WebAssembly, QuickJS-ng
+- **AI / ML:** On-device inference, llama.cpp, MLX, ONNX, YOLO, LoRA fine-tuning, RAG, vector search
+- **App & Web:** TypeScript, Python, Dart, Flutter, React Native (Expo), Next.js, Node.js, Bun
+- **Cloud & Infra:** AWS, GCP, Firebase, Cloudflare, Docker, Kubernetes, GitHub Actions
+
+[Website](https://youhanasheriff.com) · [Blog](https://youhanasheriff.com/blog) · [LinkedIn](https://linkedin.com/in/youhanasheriff) · [X](https://x.com/youhanasheriff)
